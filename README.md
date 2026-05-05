@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="obsidian-seeklogo.png" alt="Obsidian" width="600" />
+</p>
+
 Agent Skills for use with Obsidian.
 
 These skills follow the [Agent Skills specification](https://agentskills.io/specification) so they can be used by any skills-compatible agent, including Claude Code and Codex CLI.
